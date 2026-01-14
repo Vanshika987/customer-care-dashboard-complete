@@ -1,0 +1,68 @@
+.page-container {
+  padding: 20px;
+}
+
+.filter-bar {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 15px;
+}
+
+.filter-bar input {
+  padding: 6px;
+  width: 260px;
+}
+
+.filter-bar button {
+  padding: 6px 12px;
+  cursor: pointer;
+}
+
+.table-wrapper {
+  background: white;
+  border-radius: 6px;
+  padding: 10px;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+th {
+  text-align: left;
+  padding: 8px;
+  border-bottom: 2px solid #ddd;
+}
+
+td {
+  padding: 8px;
+  border-bottom: 1px solid #eee;
+}
+
+/* ===== STATUS BADGES ===== */
+
+.status-badge {
+  padding: 4px 10px;
+  border-radius: 14px;
+  font-weight: bold;
+  font-size: 12px;
+  display: inline-block;
+  min-width: 80px;
+  text-align: center;
+}
+
+.status-badge.success {
+  background: #d4f7dc;
+  color: #1e7f3f;
+}
+
+.status-badge.failed {
+  background: #ffd6d6;
+  color: #b10000;
+}
+
+.status-badge.pending {
+  background: #fff0c2;
+  color: #9a6b00;
+}

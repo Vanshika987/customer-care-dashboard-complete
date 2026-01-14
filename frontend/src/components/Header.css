@@ -1,0 +1,27 @@
+.header {
+  background-color: #1f3c88;
+  color: white;
+  padding: 14px 20px;
+
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.header h2 {
+  margin: 0;
+  font-size: 22px;
+}
+
+.header button {
+  margin-left: 10px;
+  padding: 6px 14px;
+  border: 1px solid #ddd;
+  background: white;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+.header button:hover {
+  background: #f2f2f2;
+}

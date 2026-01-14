@@ -1,0 +1,7 @@
+Transaction ID,Email,Amount,Status,Payment Mode,Provider,Merchant,Refund Status,Chargeback,Created At
+TXN2001,john.doe@gmail.com,1499.0,SUCCESS,UPI,GPay,Amazon India,NONE,false,2026-01-09T10:15:00Z
+TXN2002,alice.smith@gmail.com,899.0,FAILED,UPI,PhonePe,Flipkart,NONE,false,2026-01-09T11:45:00Z
+TXN2003,rahul.kumar@gmail.com,2999.0,PENDING,UPI,Paytm,Myntra,NONE,false,2026-01-10T08:30:00Z
+TXN2004,neha.verma@gmail.com,4200.0,SUCCESS,CARD,Credit Card,Amazon India,REQUESTED,false,2026-01-08T14:20:00Z
+TXN2005,vikram.singh@gmail.com,6500.0,FAILED,CARD,Debit Card,Swiggy,COMPLETED,true,2026-01-07T19:10:00Z
+TXN2006,arjun.mehra@gmail.com,1200.0,SUCCESS,UPI,BHIM,Zomato,NONE,false,2026-01-10T09:55:00Z

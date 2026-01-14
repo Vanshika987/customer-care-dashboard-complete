@@ -1,0 +1,14 @@
+# React
+node_modules/
+build/
+dist/
+.env
+
+# Java
+target/
+*.log
+
+# IDE
+.idea/
+.vscode/
+.DS_Store
